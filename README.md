@@ -2,7 +2,7 @@
 
 A lightweight Git written in Python. It covers the everyday basics (staging, committing, viewing history) plus simple branches and stash. Everything is stored in a `.lgit` folder, the way Git uses `.git`.
 
-It's a learning project, not a Git replacement. Read [Known issues](#known-issues) before using it on files you care about.
+It's a learning project.
 
 ## Setup
 
